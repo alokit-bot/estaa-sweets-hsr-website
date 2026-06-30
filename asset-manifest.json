@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/estaa-sweets-hsr-website/static/css/main.91d355dc.css",
+    "main.js": "/estaa-sweets-hsr-website/static/js/main.1add41ff.js",
+    "index.html": "/estaa-sweets-hsr-website/index.html",
+    "main.91d355dc.css.map": "/estaa-sweets-hsr-website/static/css/main.91d355dc.css.map",
+    "main.1add41ff.js.map": "/estaa-sweets-hsr-website/static/js/main.1add41ff.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.91d355dc.css",
+    "static/js/main.1add41ff.js"
+  ]
+}
